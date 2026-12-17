@@ -1,36 +1,35 @@
 <pre>
 MIGUEL GRILO
 ============
-
-Estudante de Ciência da Computação.
-Interessado em Engenharia de Software e Cibersegurança.
-
----------------
-Entre em Contato
-
-» GitHub     → <a href="https://github.com/grilocode">https://github.com/grilocode</a>
-» LinkedIn   → <a href="https://www.linkedin.com/in/miguel-vs-grilo/">https://linkedin.com/in/miguel-vs-grilo</a>
-» Email      → miguelgrilotech@gmail.com
+  
+Computer Science Student  
+Interested in Software Engineering and Cybersecurity.
 
 ---------------
-Habilidades e Ferramentas
+Connect With Me
 
-» Linguagens:      Java
-» Banco de Dados:  PostgreSQL
-» Ferramentas:     Git
+» GitHub    → <a href="https://github.com/grilocode">https://github.com/grilocode</a>
+» LinkedIn  → <a href="https://www.linkedin.com/in/miguel-vs-grilo/">https://linkedin.com/in/miguel-vs-grilo</a>
+» Email:    → miguelgrilotech@gmail.com
 
 ---------------
-Projetos
+Skills & Tools
 
-● RPG
-  ✦ Jogo de RPG por turnos desenvolvido em Java, com mecânicas de combate, gerenciamento de atributos, inventário e seleção
-de personagens.
+» Languages:   Java
+» Backend:     Spring Boot
+» Databases:   PostgreSQL
+» Dev Tools:   Git, Maven
 
-● Sistema Bancário
-  ✦ Aplicação bancária desenvolvida em Java, com operações de criação e gerenciamento de contas, depósitos, saques e 
-transferências.
-   
 ---------------
-Obrigado pela visita!
-Aberto a novas oportunidades, desafios e colaborações.
+Projects
+
+● TaskFlow
+  ✦ REST API for project and task management, built with Java, Spring Boot, and PostgreSQL.
+
+● Banking System
+  ✦ Banking application developed in Java, featuring account creation and management, deposits, withdrawals, and transfers.
+
+---------------
+Thanks for visiting my profile!
+Open to new opportunities, challenges, and collaborations.
 </pre>
